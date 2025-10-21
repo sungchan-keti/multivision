@@ -1,0 +1,11 @@
+{
+  "rtsp_urls": [
+    "rtsp://example.com:554/stream1",
+    "rtsp://example.com:554/stream2",
+    "rtsp://example.com:554/stream3",
+    "rtsp://example.com:554/stream4"
+  ],
+  "window_width": 1280,
+  "window_height": 720,
+  "reconnect_delay": 5
+}
